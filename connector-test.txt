@@ -1,0 +1,2 @@
+GitHub connector write-access test — 29 November 2026.
+This is a standalone test file; no application code was changed.
